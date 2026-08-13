@@ -1,0 +1,15 @@
+
+version: 2
+
+sources:
+  - name: menu_src
+    database: snowflake_learning_db
+    schema: dileep_load_sample_data_from_s3
+    tables:
+      - name: menu
+
+  - name: fivetran_src
+    database: dil_raw
+    schema: google_sheets
+    tables:
+     - name: employee_fivetran
