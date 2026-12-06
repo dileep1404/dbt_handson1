@@ -2,6 +2,7 @@ version: 2
 
 sources:
   - name: raw_dl2_data
+    database: DIL_RAW
     schema: raw_dl2
     tables:
       - name: books_dl2
