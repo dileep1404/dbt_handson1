@@ -49,8 +49,8 @@ models:
       Integration:
         +materialized: table
         +schema: DBT_DWH
-      DWH:
+      Marts:
         +materialized: table
-        +shcema: DWH_DL3
+        +schema: DWH_DL3
 
 
